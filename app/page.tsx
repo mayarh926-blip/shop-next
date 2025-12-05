@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { SiXiaomi, SiApple, SiSamsung } from "react-icons/si";
 
 export default function Home() {
@@ -26,13 +27,19 @@ export default function Home() {
         <h2 className="font-semibold text-lg sm:text-xl lg:text-2xl mt-4 text-center">
           تأسس المحل سنة 2011 في دمشق واصبح <br className="hidden sm:block" /> الواجهة الاولى للذي يبحث عن احدث الاجهزة <br className="hidden sm:block" /> نقدم في هذا المتجر جميع الخدمات الالكترونية 
         </h2>
+     
         <div className="flex flex-col sm:flex-row justify-center items-center gap-4 w-full m-auto mt-6 sm:mt-8">
-          <div>
+        <Link href="/servers">
+        <div>
             <button className="px-4 sm:px-6 py-2 bg-black text-white rounded-2xl transition duration-300 ease-in-out hover:bg-gradient-to-r from-black to-amber-500 text-sm sm:text-base w-full sm:w-auto">عرض الخدمات</button>
           </div>
-          <div>
+        </Link>
+         <Link href="/contact">
+         <div>
             <button className="px-4 sm:px-6 py-2 bg-black text-white rounded-2xl transition duration-300 ease-in-out hover:bg-gradient-to-r  from-amber-500 to-black  text-sm sm:text-base w-full sm:w-auto">تواصل معنا</button>
           </div>
+         </Link>
+         
         </div>
       </div>
     </section>
